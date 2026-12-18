@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMS Spam Detector</title>
+	
+    <link rel="stylesheet" href="frontEnd.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>SMS SPAM DETECTOR</h1>
+            <p>AI-powered SMS Spam and Scam Detection System</p>
+        </header>
+
+        <main>
+
+            <div class="input-section">
+
+                <h2>Check Your Message</h2>
+
+                <p>Enter an SMS message to identify whether it is Spam or Ham.</p>
+
+                <textarea
+                    id="smsMessage"
+                    placeholder="Enter your SMS message here..."
+                    maxlength="2000">
+                </textarea>
+
+                <div class="character-count">
+                    <span id="charCount">0</span>/2000 characters
+                </div>
+
+                <button id="checkButton" onclick="checkMessage()">
+                    Check Message
+                </button>
+
+            </div>
+
+
+            <!-- Prediction Result -->
+
+            <div class="result-section" id="resultSection">
+
+                <h2>Prediction Result</h2>
+
+                <div id="resultStatus" class="result-status">
+                    No prediction yet
+                </div>
+
+                <p id="resultMessage">
+                    Enter a message to get started.
+                </p>
+
+                <div class="probability-container">
+
+                    <p>Spam Probability</p>
+
+                    <div class="progress-bar">
+
+                        <div id="probabilityBar" class="progress"></div>
+
+                    </div>
+
+                    <span id="probabilityValue">0%</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- History Section -->
+
+            <div class="history-section">
+
+                <h2>Recent Predictions</h2>
+
+                <div id="historyList">
+
+                    <p class="empty-history">
+                        No prediction history available.
+                    </p>
+
+                </div>
+
+                <button class="clear-button" onclick="clearHistory()">
+                    Clear History
+                </button>
+
+            </div>
+
+        </main>
+
+        <footer>
+
+            <p>SMS Spam Detector | Java + Oracle + Machine Learning</p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="front.js"></script>
+
+</body>
+
+</html>

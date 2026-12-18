@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMS Spam Detector</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>SMS Spam and Scam Detector</h1>
+
+    <p>Enter your SMS message below to check whether it is Spam or Ham.</p>
+
+    <form action="predict" method="post">
+        <label for="message">Enter your SMS:</label>
+        <br><br>
+
+        <textarea id="message" name="message"
+                  rows="6" cols="50"
+                  placeholder="Type your SMS message here..."
+                  required></textarea>
+
+        <br><br>
+        <button type="submit">Check Message</button>
+    </form>
+
+</body>
+</html>
